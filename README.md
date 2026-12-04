@@ -206,4 +206,3 @@ GitHub: https://github.com/ShaikNawazShareef
 - NumPy
 - Uvicorn
 - Python Open-Source Community
-````[cite: 7, 8, 9, 10, 11]
